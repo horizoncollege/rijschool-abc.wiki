@@ -32,4 +32,6 @@ Wij moeten doorgaan met het gebruiken van comments. Comments helpen enorm veel m
 Het delen van uitleg en onze inzet is ook erg belangrijk dat wij hiermee doorgaan. Het delen van uitleg is erg fijn aangezien wij elke dag achter nieuwe functies van het Laravel Framework. Zo kunnen wij elke dag elkaar nieuwe dingen uitleggen en dit toepassen op onze projecten.
 
 ## Starten ##
-Voor de volgende tijd moeten wij starten met het gebruiken van Branches in github. Wij merken dat wij vaak merge issues hebben omdat wij allemaal in de main branch werken. Daarom lijkt het ons verstandig dat wij vanaf nu in losse branches werken zodat wij dit kunnen tege
+Voor de volgende tijd moeten wij starten met het gebruiken van Branches in github. Wij merken dat wij vaak merge issues hebben omdat wij allemaal in de main branch werken. Daarom lijkt het ons verstandig dat wij vanaf nu in losse branches werken zodat wij dit kunnen tegengaan. 
+
+Ook moeten wij gaan starten met het linken naar taakjes in ons logboek. Hiermee wordt bedoeld dat wij taken uit ons in ons logboek verwijzen naar taken in github projects. Dit zorgt voor meer duidelijkheid.
