@@ -35,3 +35,33 @@ Het delen van uitleg en onze inzet is ook erg belangrijk dat wij hiermee doorgaa
 Voor de volgende tijd moeten wij starten met het gebruiken van Branches in github. Wij merken dat wij vaak merge issues hebben omdat wij allemaal in de main branch werken. Daarom lijkt het ons verstandig dat wij vanaf nu in losse branches werken zodat wij dit kunnen tegengaan. 
 
 Ook moeten wij gaan starten met het linken naar taakjes in ons logboek. Hiermee wordt bedoeld dat wij taken uit ons in ons logboek verwijzen naar taken in github projects. Dit zorgt voor meer duidelijkheid.
+
+
+# Retrospective 2 Chris, Abbi en Bruno
+
+Op 23 april hebben wij onze tweede en ook laatste sprint gehad. Na deze sprint hebben wij met onze docent 5 kaartjes gekregen met vragen die wij moesten beantwoorden. Dit waren de volgende vragen:
+
+- Wat hebben we deze sprint geleerd
+- Wat ging goed deze sprint
+- Welke impediment(s) had(den) voorkomen kunnen worden?
+- Op welke manier kan de stand-up nog effectiever worden?
+- Met welke beslissing was jij het deze sprint niet eens?
+
+Per onderwerp hebben wij weer een klein stukje tekst getypt.
+
+## Wat hebben we deze sprint geleerd? ##
+Wij hebben geleerd hoe je in een framework moet werken. Wij begrijpen nu beter hoe MVC (Model, View, Controller) werkt. 
+
+## Wat ging goed deze sprint? ##
+Deze sprint ging de samenwerking beter en dat wij meer bezig waren met onze eigen taken dan die van anderen. Hierdoor hadden wij geen merge issues of andere problemen zoals stress of ruzie.
+
+## Welke impediment(s) had(den) voorkomen kunnen worden? ##
+Het was handiger geweest als Abbi gelijk in sprint 1 al aan zijn agenda had gewerkt, maar dat wouden wij niet aangezien wij eerst aan de Front-end wouden werken en alle back-end in sprint 2 wouden doen.
+
+## Op welke manier kan de stand-up nog effectiever worden? ##
+Wij zijn tot de conclusie gekomen dat het handiger is dat iedereen zelf zijn logboek invult in plaats van dat 1 persoon dit iedere dag doet. Hierdoor kunnen kleine fouten voorkomen kunnen worden en kan je specifieker zijn. 
+
+## Met welke beslissing was jij het deze sprint niet eens? ##
+Ik (Bruno) was het er niet mee eens dat als je een instructeur wou toevoegen dat je naar een nieuwe pagina werd gebracht in plaats van een pop-up. Uiteindelijk ben ik toch meegegaan met het idee, want Chris zei dat wij nergens anders pop-ups gebruikte dus daarom was het verstandiger om het registratieformulier voor een instructeur op een hele nieuwe pagina te zetten.
+
+
