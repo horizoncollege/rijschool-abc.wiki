@@ -39,7 +39,7 @@ Ook moeten wij gaan starten met het linken naar taakjes in ons logboek. Hiermee 
 
 # Retrospective 2 Chris, Abbi en Bruno
 
-Op 23 april hebben wij onze tweede en ook laatste sprint gehad. Na deze sprint hebben wij met onze docent 5 kaartjes gekregen met vragen die wij moesten beantwoorden. Dit waren de volgende vragen:
+Op 23 april hebben wij onze tweede sprint gehad. Na deze sprint hebben wij met onze docent 5 kaartjes gekregen met vragen die wij moesten beantwoorden. Dit waren de volgende vragen:
 
 - Wat hebben we deze sprint geleerd
 - Wat ging goed deze sprint
@@ -63,5 +63,48 @@ Wij zijn tot de conclusie gekomen dat het handiger is dat iedereen zelf zijn log
 
 ## Met welke beslissing was jij het deze sprint niet eens? ##
 Ik (Bruno) was het er niet mee eens dat als je een instructeur wou toevoegen dat je naar een nieuwe pagina werd gebracht in plaats van een pop-up. Uiteindelijk ben ik toch meegegaan met het idee, want Chris zei dat wij nergens anders pop-ups gebruikte dus daarom was het verstandiger om het registratieformulier voor een instructeur op een hele nieuwe pagina te zetten.
+
+
+# Retrospective 3 Chris, Abbi en Bruno
+
+Op 22 mei hebben wij onze derde en ook laatste sprint gehad. Na deze sprint hebben wij wederom met onze docent 5 kaartjes gekregen met vragen die wij moesten beantwoorden. Dit waren de volgende vragen:
+
+- Welke Impediment heeft de meeste vertraging veroorzaakt?
+- Is er in deze sprint alles aan gedaan om de belangrijkste items het eerste af te ronden?
+- Wat hebben we in deze sprint geleerd?
+- Als alles mogelijk was en je kon 1 ding veranderen, wat zou dat dan zijn?
+- Wat is er nodig om de volgende sprint nog succesvoller te maken?
+
+Per onderwerp hebben wij weer een klein stukje tekst getypt.
+
+## Welke Impediment heeft de meeste vertraging veroorzaakt? ##
+Wij (Chris, Abbi en Bruno) vinden dat de agenda de meeste vertraging heeft veroorzaakt. Wij zijn hier het hele project mee bezig geweest. Dit was veel te lang. Het leek ons verstandiger om de agenda volgende keer minder complex te maken, want op dit moment was het nog te ingewikkeld voor ons.
+
+## Is er in deze sprint alles aan gedaan om de belangrijkste items het eerste af te ronden? ##
+Deze sprint hadden wij als grootste taken de agenda, en een knop om je als instructeur ziek te melden. De belangrijkste taak blijft de agenda. Wij hebben er alles aan gedaan om dit als eerste af te ronden. Dit was vrij lastig, maar met behulp van docenten is dit zeker gelukt.
+
+## Wat hebben we in deze sprint geleerd? ##
+Wij hebben deze sprint vooral geleerd te werken met relations. Deze sprint was daar ook vooral voor bedoeld. Wij hebben meer kennis en ervaring opgedaan en dit gebruikt voor ons project.
+
+## Als alles mogelijk was en je kon 1 ding veranderen, wat zou dat dan zijn? ##
+Het veranderen van het ziekmelden als instructeur. Op dit moment worden hier geen relations voor gebruikt, aangezien wij geen tijd daar meer voor hadden. Als wij 1 ding mochten veranderen zou het zeker dat zijn.
+
+## Wat is er nodig om de volgende sprint nog succesvoller te maken? ##
+Een betere planning over de user stories zou onze volgende sprint nog succesvoller maken. Als we alles beter hadden gepland waren wij er ook zeker van dat alles af was geweest.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
