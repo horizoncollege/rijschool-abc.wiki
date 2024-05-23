@@ -81,7 +81,7 @@ Per onderwerp hebben wij weer een klein stukje tekst getypt.
 Wij (Chris, Abbi en Bruno) vinden dat de agenda de meeste vertraging heeft veroorzaakt. Wij zijn hier het hele project mee bezig geweest. Dit was veel te lang. Het leek ons verstandiger om de agenda volgende keer minder complex te maken, want op dit moment was het nog te ingewikkeld voor ons.
 
 ## Is er in deze sprint alles aan gedaan om de belangrijkste items het eerste af te ronden? ##
-Deze sprint hadden wij als grootste taken de agenda, en een knop om je als instructeur ziek te melden. De belangrijkste taak blijft de agenda. Wij hebben er alles aan gedaan om dit als eerste af te ronden. Dit was vrij lastig, maar met behulp van docenten is dit zeker gelukt.
+Deze sprint hadden wij als grootste taken de agenda, een functie om je als instructeur ziek te melden, en een optie om een opmerking toe te voegen aan een rijles. De belangrijkste taak blijft de agenda. Wij hebben er alles aan gedaan om dit als eerste af te ronden. Dit was vrij lastig, maar met behulp van docenten is dit zeker gelukt.
 
 ## Wat hebben we in deze sprint geleerd? ##
 Wij hebben deze sprint vooral geleerd te werken met relations. Deze sprint was daar ook vooral voor bedoeld. Wij hebben meer kennis en ervaring opgedaan en dit gebruikt voor ons project.
