@@ -63,7 +63,26 @@ Tijdens de sprint reviews hebben we de feedback (verbetervoorstellen) van de pro
 #### T9: Reflectie
 We hebben de verbetervoorstellen van de product owner en onszelf genoteerd en verwerkt als user story in de volgende sprint.
 
-## B1-K2 Werkt in een ontwikkelteam
-### B1-K2-W1 Voert overleg
-### B1-K2-W2 Presenteert het opgeleverde werk
-### B1-K2-W3 Reflecteert op het werk
+## B1-K2: Werkt in een ontwikkelteam
+### B1-K2-W1: Voert overleg
+#### T1,T2,T3: Actieve deelname
+Tijdens dit project zijn we regelmatig met vragen naar de docent gelopen om hulp. Als een van de teamgenoten bij de docent is, zorgen we ervoor dat alle teamgenoten hier ook van de hoogte op zijn, zodat iedereen wat het probleem is en hoe we het op kunnen lossen. Na een review zorgen we er ook voor dat alle vragen zijn beantwoord en opgeschreven in Teams, zodat alle teamgenoten en docenten mee kunnen kijken.
+
+#### T1,T2,T3: Afstemmen
+We hebben tijdens het project veel contact gehad met elkaar via Discord. Ook zorgen wij ervoor dat als een van de teamgenoten ziek is, iedereen hiervan op de hoogte wordt gebracht. Daarnaast laten wij het de docenten ook weten via teams als een van de teamgenoten ziek is en nadat wij een taakje hebben afgerond.
+
+#### T1,T2,T3: Afspraken vastleggen
+We zetten tijdens het project al onze take in onze agenda’s. Ook zorgden wij ervoor dat alle datums en deadlines goed waren genoteerd in GitHub en in de sprints. Zo voorkomen wij dat er onduidelijk ontstond betreft de datum waarop een taakje moest worden afgerond. In onze README staan ook de datums van de sprints die wij hebben gehad.
+
+#### T1,T2,T3: Afspraken nakomen
+Tijdens dit project hebben we veel contact gehad met de docenten. Zo hebben wij ook de feedback van de docenten verwerkt. Een voorbeeld hiervan zijn database relations. Dit kregen wij als verbeterpunt in sprint 2, en hebben wij succesvol toegepast in sprint 3.
+
+### B1-K2-W2: Presenteert het opgeleverde werk
+#### T7: Presentatie
+Tijdens de sprint reviews presenteerde iedereen zijn eigen taakjes. Ik had bijvoorbeeld als taakje om een contactformulier te maken. Ik heb dit dus gepresenteerd tijdens de sprint review. Ik kon alles uitleggen en demonstreren.
+
+#### T7: Informeren betrokkenen
+Tijdens de sprint reviews proberen wij alles zo goed mogelijk uit te leggen aan de docenten. Als iets onduidelijk is beantwoorden wij de vragen van de docent. Als dit niet in een keer duidelijk is, proberen wij dit aan de hand van een voorbeeld uit te leggen aan de docent.
+
+#### T7: Reactie op feedback
+Als we na een sprint review feedback krijgen van een docent, zorgen wij ervoor dat dit als eerste goed genoteerd is en daarna voegen wij dit toe als taakje in GitHub. We zorgen er ook voor dat de feedback van de docent genoteerd staat in de GitHub Wiki.
