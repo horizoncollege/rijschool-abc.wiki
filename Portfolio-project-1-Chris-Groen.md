@@ -86,3 +86,13 @@ Tijdens de sprint reviews proberen wij alles zo goed mogelijk uit te leggen aan 
 
 #### T7: Reactie op feedback
 Als we na een sprint review feedback krijgen van een docent, zorgen wij ervoor dat dit als eerste goed genoteerd is en daarna voegen wij dit toe als taakje in GitHub. We zorgen er ook voor dat de feedback van de docent genoteerd staat in de GitHub Wiki.
+
+### B1-K2-W3: Reflecteert op het werk
+#### T8: Feedbackproces
+Na een sprint review maken wij een retrospective. Hierin staan alle verbeterpunten vermeld van onszelf maar ook van het werken in een teamverband. We maken hier altijd een foto van en uploaden deze in onze GitHub Wiki.
+
+#### T8: Reactie op feedback
+Als we na een sprint review feedback krijgen van een docent, zorgen wij ervoor dat dit als eerste goed genoteerd is en daarna voegen wij dit toe als taakje in GitHub. We zorgen er ook voor dat de feedback van de docent genoteerd staat in de GitHub Wiki. 
+
+#### T8: Proactieve houding
+Tijdens een sprint review proberen wij ons altijd zo professioneel mogelijk op te stellen. We staan met een proactieve houding voor het bord en staan open voor alle feedback. We proberen alle verbeterpunten van de docent zo goed mogelijk op te schrijven en beantwoorden de vragen die de docent heeft.
