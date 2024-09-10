@@ -1,4 +1,12 @@
 # Inleiding
+Voor dit project heb ik samengewerkt met Bruno en Abbi. Het doel was om een webapplicatie te maken voor een rijschool, met een loginsysteem.
+
+De gebruiker moet zich kunnen aanmelden voor rijlessen en zijn eigen rijlessen inplannen. Daarnaast moet de gebruiker de optie hebben om zich ziek te melden, opmerkingen toe te voegen bij lessen en een contactformulier in te vullen.
+
+De rijschoolhouder moet een overzicht kunnen zien met alle leerlingen en rijinstructeurs. Daarnaast moet de rijschoolhouder alle rijlessen kunnen zien die zijn ingepland, maar de leerling alleen zijn of haar eigen rijlessen. De rijschoolhouder moet ook de mogelijkheid hebben om de ingevulde contactformulieren te kunnen zien en deze te kunnen verwijderen.
+
+Op de homepagina van de website staat belangrijke informatie over de rijschool. In de navigatiebalk van de website staan linkjes naar meerdere pagina’s, en 2 knoppen om te kunnen inloggen en aanmelden.
+
 
 ## B1-K1: Realiseert Software
 ### B1-K1-W1: Plant werkzaamheden en bewaakt de voortgang
