@@ -144,6 +144,10 @@ Tijdens een sprint review proberen wij ons altijd zo professioneel mogelijk op t
 
 [Wiki - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc/wiki)
 
+[Logboek - Vierkante Wielen]()
+
+[Figma Design - Vierkante Wielen](https://www.figma.com/design/l25pgwYEGU69f53lMnQeDM/Rijschool-Vierkante-Wielen?node-id=0-1&node-type=canvas&t=Oey4MYWcJr4ePrwc-0)
+
 [Sprint Review 1 2024-04-02](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EfzfqfnBFVxJuuvyNUfnM4gBY6zd-3M5CtfuIt1P6Cpsyg?e=obrlPg)
 
 [Sprint Review 1 Retrospective 2024-04-23](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EZQLvHulXD1Cv005O-6f0l4BylCAd7I_2M06xwTA6WP2mg?e=UzmVRl)
