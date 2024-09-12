@@ -138,7 +138,9 @@ Tijdens een sprint review proberen wij ons altijd zo professioneel mogelijk op t
 
 **Bestanden**
 [Github Projects - Vierkante Wielen](https://github.com/orgs/horizoncollege/projects/100/views/2)
+
 [Github Repository - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc)
+
 [Wiki - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc/wiki)
 
 [Sprint Review 1 2024-04-02](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EfzfqfnBFVxJuuvyNUfnM4gBY6zd-3M5CtfuIt1P6Cpsyg?e=obrlPg)
