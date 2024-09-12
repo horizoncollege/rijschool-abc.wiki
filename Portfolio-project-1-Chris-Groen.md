@@ -137,6 +137,7 @@ Als we na een sprint review feedback krijgen van een docent, zorgen wij ervoor d
 Tijdens een sprint review proberen wij ons altijd zo professioneel mogelijk op te stellen. We staan met een proactieve houding voor het bord en staan open voor alle feedback. We proberen alle verbeterpunten van de docent zo goed mogelijk op te schrijven en beantwoorden de vragen die de docent heeft.
 
 **Bestanden**
+
 [Github Projects - Vierkante Wielen](https://github.com/orgs/horizoncollege/projects/100/views/2)
 
 [Github Repository - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc)
