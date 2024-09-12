@@ -1,5 +1,3 @@
-# Vierkante Wielen
-
 ## Introductie
 
 Vierkante wielen is rijschoolwebsite waar je kan lessen. gespecialiceerd voor mensen met een beperking of handicap. Je kan op onze website een gratis proefles krijgen om te ervaren hoe autorijden voor de eerste keer is. Je kan ook via het portaal zelf lessen inplannen dit kan je doen in de agenda. Ook kan je natuurlijk zelf je eigen lessenpakket kopen.
