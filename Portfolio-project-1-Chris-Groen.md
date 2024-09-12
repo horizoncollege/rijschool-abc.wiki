@@ -7,6 +7,7 @@ De rijschoolhouder moet een overzicht kunnen zien met alle leerlingen en rijinst
 
 Op de homepagina van de website staat belangrijke informatie over de rijschool. In de navigatiebalk van de website staan linkjes naar meerdere pagina’s, en 2 knoppen om te kunnen inloggen en aanmelden.
 
+![image](https://github.com/user-attachments/assets/edc9f2f4-5ce9-498e-9b43-b9409886043e)
 
 ## B1-K1: Realiseert Software
 ### B1-K1-W1: Plant werkzaamheden en bewaakt de voortgang
@@ -14,21 +15,33 @@ Op de homepagina van de website staat belangrijke informatie over de rijschool. 
 Voor dit project hebben we gebruik gemaakt van user stories. We hebben iedere user story verdeeld in verschillende acceptatiecriteria door middel van de checklist functie in GitHub Projects. Na het afronden van een user story, wordt deze verplaatst naar ‘testing’ waar vervolgens iemand anders van het team de user story naloopt op functionaliteit. 
 Een voorbeeld van een Definition of Done is: ‘Bij alle taakjes is een test uitgevoerd door een tweede persoon’. Dit is iets wat bij iedere user story uitgevoerd moet worden.
 
+![image](https://github.com/user-attachments/assets/7ec983bb-19c2-47f0-a976-d1e566223945)
+
 #### T1,T2,T3,T4: Criteria user stories
 We hebben gebruik gemaakt van user stories. In de user stories hebben we door middel van de checklist functie verschillende acceptatiecriteria neergezet waaraan de user story moest voldoen.
+
+![image](https://github.com/user-attachments/assets/8bd6e3fe-f85d-4886-9209-064a3706510e)
 
 #### T1,T2,T3,T4: Planning maken
 We hebben gebruik gemaakt van sprints. In iedere sprint staan een aantal taakjes. Het is de bedoeling dat deze taakjes in de sprint worden afgerond. Op basis van wanneer een taakje af moet, maakt GitHub automatisch een planning.
 
+![image](https://github.com/user-attachments/assets/748f3957-5dc6-46ee-99f7-d5c43a7b48b6)
+
 #### T1,T2,T3,T4: Voortgang bewaken
 We hebben bij iedere user story een prioriteit ingesteld. Dit is een nummer tussen 1 en 100. Zo kan worden ingeschat hoe moeilijk een taakje is en hoelang het gaat duren.
+
+![image](https://github.com/user-attachments/assets/dd5ef114-0164-4d94-8e9d-dc5b35f080f4)
 
 ### B1-K1-W2: Ontwerpt software
 #### T4: Ontwerp
 We hebben ervoor gezorgd dat iedere user story duidelijk is. Bijvoorbeeld bij een user story: “Als gebruiker wil ik contact opnemen met de rijschool door middel van een contactformulier, zodat ik niet hoef te bellen of e-mailen.” Deze user story hebben we in GitHub desktop vertaald naar “Contactformulier (gebruiker), zodat wij snel kunnen zien wat er gedaan moet worden.
 
+![image](https://github.com/user-attachments/assets/8048ad7d-d433-492f-8891-8b844a4ac504)
+
 #### T4: Schema-technieken
 We hebben gebruik gemaakt van activiteitendiagrammen. Zo kunnen we snel zien wat de bedoeling is en wat de volgorde moet zijn bij bepaalde functionaliteiten.
+
+![image](https://github.com/user-attachments/assets/ab16d3e3-b381-4e8b-82cd-fb0615caedd2)
 
 #### T4: Onderbouwing
 We hebben bij het ontwerpen van het project rekening gehouden met de wensen van de product owner. Zo hebben we er ook voor gezorgd dat er een fraai kleurenpalet is gebruikt en alles is nagekeken voordat we begonnen met het bouwen van de webapplicatie. We hebben bij het opleveren van het ontwerp uitgebreid uitgelegd waarom wij sommige keuzes gemaakt hebben.
@@ -37,17 +50,24 @@ We hebben bij het ontwerpen van het project rekening gehouden met de wensen van 
 #### T5: Gerealiseerde User Stories
 We hebben de user stories die groter waren opgesplitst in kleinere user stories, zodat het allemaal binnen de sprint planning past. Een voorbeeld hiervan is de overzichtspagina. Deze pagina moest er anders uit zien voor de leerling dan de instructeur. 
 
+![image](https://github.com/user-attachments/assets/6d4e01cc-3c4e-461e-acfd-f84feaff8b74)
+![image](https://github.com/user-attachments/assets/fa5c2e4f-0256-4764-8dce-c414b74e38ca)
+
 #### T5: Kwaliteit opgeleverde functionaliteiten
 We hebben tijdens de sprint reviews alle user stories en de resultaten laten zien aan de product owner. Daarnaast hebben we ervoor gezorgd dat een user story niet af is zonder het verwachte resultaat te behalen. Een user story is niet klaar zonder dat het is nagekeken door iemand van het team.
 
 #### T5: Kwaliteit code
 We hebben tijdens het programmeren gebruik gemaakt van bepaalde technieken om onze code zo efficiënt mogelijk te schrijven. Bijvoorbeeld het gebruik van includes. Het voordeel van Laravel is dat je PHP-code vaak een stuk sneller/korter kan opschrijven, wat ervoor zorgt dat de code er overzichtelijker uitziet.
 
+![image](https://github.com/user-attachments/assets/eb652c99-1668-46bc-b3c6-eac9fd4e007e)
+
 #### T5: Code Conventions
 Dit project zijn wij nog niet bezig geweest met code conventions. Dit is wel de bedoeling voor het volgende project.
 
 #### T5: Verzorging code
 Wij hebben al onze code voorzien van comments, zodat iedereen van ons team, inclusief de product owner de code kan begrijpen. Daarnaast maakt het de code overzichtelijker en meer gestructureerd.
+
+![image](https://github.com/user-attachments/assets/297b29c6-d11e-48e5-9183-f66187d5cbea)
 
 #### T5: Versiebeheer
 We hebben tijdens dit project helaas geen gebruik gemaakt van branches, wat zeker wel de bedoeling is voor het volgende project. Het voordeel van branches is dat er minder snel merging issues ontstaan en iedereen gemakkelijk aan zijn eigen code kan werken, onafhankelijk van op welke versie zij zitten.
@@ -56,8 +76,13 @@ We hebben tijdens dit project helaas geen gebruik gemaakt van branches, wat zeke
 #### T6: Test plan
 Nadat een user story is afgerond, wordt deze getest door iemand anders van ons team. Hij of zij loopt de user story na en controleert of alles werkt. Als er problemen ontstaan, wordt dit door middel van een opmerking teruggekoppeld aan de eigenaar van de user story. Als alles klopt, wordt dit door middel van een opmerking teruggekoppeld aan de eigenaar en wordt het taakje verplaatst naar ‘Done’.
 
+![image](https://github.com/user-attachments/assets/2d7d2199-8991-4901-9d81-f1cbb4fb03c8)
+![image](https://github.com/user-attachments/assets/459168d9-7970-44f0-b10b-5d01589c31a2)
+
 #### T6: Testscenario
 We hebben in ons activiteitendiagram duidelijk neergezet wat voor ‘routes’ een bepaalde functie heeft. Als er namelijk meerdere opties zijn moet het ook duidelijk zijn wat hierachter staat. Door het gebruiken van een activiteitendiagram werd dit voor iedereen duidelijk en overzichtelijk.
+
+![image](https://github.com/user-attachments/assets/b19b68a7-3569-450f-a41d-0cd86d895f1e)
 
 #### T6: Testrapport
 
@@ -78,6 +103,8 @@ Tijdens dit project zijn we regelmatig met vragen naar de docent gelopen om hulp
 
 #### T1,T2,T3: Afstemmen
 We hebben tijdens het project veel contact gehad met elkaar via Discord. Ook zorgen wij ervoor dat als een van de teamgenoten ziek is, iedereen hiervan op de hoogte wordt gebracht. Daarnaast laten wij het de docenten ook weten via teams als een van de teamgenoten ziek is en nadat wij een taakje hebben afgerond.
+
+![image](https://github.com/user-attachments/assets/174e3fbe-d258-4116-869a-419671865fea)
 
 #### T1,T2,T3: Afspraken vastleggen
 We zetten tijdens het project al onze take in onze agenda’s. Ook zorgden wij ervoor dat alle datums en deadlines goed waren genoteerd in GitHub en in de sprints. Zo voorkomen wij dat er onduidelijk ontstond betreft de datum waarop een taakje moest worden afgerond. In onze README staan ook de datums van de sprints die wij hebben gehad.
