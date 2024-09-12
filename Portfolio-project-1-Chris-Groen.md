@@ -93,7 +93,7 @@
 
 [Wiki - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc/wiki)
 
-[Logboek - Vierkante Wielen]()
+[Logboek - Vierkante Wielen](https://tallandcollege-my.sharepoint.com/:x:/g/personal/170370_student_talland_nl/EV5B9eDKDvpHnAm3LHm9OZoBCWGxSwnRCTOWhHUkifBgZQ?e=IP2fhl)
 
 [Figma Design - Vierkante Wielen](https://www.figma.com/design/l25pgwYEGU69f53lMnQeDM/Rijschool-Vierkante-Wielen?node-id=0-1&node-type=canvas&t=Oey4MYWcJr4ePrwc-0)
 
