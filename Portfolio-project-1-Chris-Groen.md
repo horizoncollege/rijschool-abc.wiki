@@ -141,10 +141,13 @@ Tijdens een sprint review proberen wij ons altijd zo professioneel mogelijk op t
 [Github Repository - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc)
 [Wiki - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc/wiki)
 
-[Sprint Review 1 2024-04-02]
-[Sprint Review 1 Retrospective 2024-04-23]
-[Sprint Review 2 2024-04-23]
-[Sprint Review 3 2024-05-22]
+[Sprint Review 1 2024-04-02](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EfzfqfnBFVxJuuvyNUfnM4gBY6zd-3M5CtfuIt1P6Cpsyg?e=obrlPg)
+
+[Sprint Review 1 Retrospective 2024-04-23](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EZQLvHulXD1Cv005O-6f0l4BylCAd7I_2M06xwTA6WP2mg?e=UzmVRl)
+
+[Sprint Review 2 2024-04-23](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EVqgbfrDRaBLmaw0hepWNCUB8Da7nFG6yTjCu-2vOQc8XA?e=0JfW5B)
+
+[Sprint Review 3 2024-05-22](https://tallandcollege-my.sharepoint.com/:v:/g/personal/166389_student_talland_nl/EZT_8tbZjvJEk0vvorUibn8BipGeF_Zu_p3AJNGyM4O_Dw?e=cs1oPI)
 
 
 
