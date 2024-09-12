@@ -109,6 +109,8 @@ We hebben tijdens het project veel contact gehad met elkaar via Discord. Ook zor
 #### T1,T2,T3: Afspraken vastleggen
 We zetten tijdens het project al onze take in onze agenda’s. Ook zorgden wij ervoor dat alle datums en deadlines goed waren genoteerd in GitHub en in de sprints. Zo voorkomen wij dat er onduidelijk ontstond betreft de datum waarop een taakje moest worden afgerond. In onze README staan ook de datums van de sprints die wij hebben gehad.
 
+![image](https://github.com/user-attachments/assets/eea42dcb-302f-48c8-8560-16352705cedd)
+
 #### T1,T2,T3: Afspraken nakomen
 Tijdens dit project hebben we veel contact gehad met de docenten. Zo hebben wij ook de feedback van de docenten verwerkt. Een voorbeeld hiervan zijn database relations. Dit kregen wij als verbeterpunt in sprint 2, en hebben wij succesvol toegepast in sprint 3.
 
@@ -129,5 +131,23 @@ Na een sprint review maken wij een retrospective. Hierin staan alle verbeterpunt
 #### T8: Reactie op feedback
 Als we na een sprint review feedback krijgen van een docent, zorgen wij ervoor dat dit als eerste goed genoteerd is en daarna voegen wij dit toe als taakje in GitHub. We zorgen er ook voor dat de feedback van de docent genoteerd staat in de GitHub Wiki. 
 
+![image](https://github.com/user-attachments/assets/6d8f0276-50c7-41c5-86b5-b73a4e5a498f)
+
 #### T8: Proactieve houding
 Tijdens een sprint review proberen wij ons altijd zo professioneel mogelijk op te stellen. We staan met een proactieve houding voor het bord en staan open voor alle feedback. We proberen alle verbeterpunten van de docent zo goed mogelijk op te schrijven en beantwoorden de vragen die de docent heeft.
+
+**Bestanden**
+[Github Projects - Vierkante Wielen](https://github.com/orgs/horizoncollege/projects/100/views/2)
+[Github Repository - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc)
+[Wiki - Vierkante Wielen](https://github.com/horizoncollege/rijschool-abc/wiki)
+
+[Sprint Review 1 2024-04-02]
+[Sprint Review 1 Retrospective 2024-04-23]
+[Sprint Review 2 2024-04-23]
+[Sprint Review 3 2024-05-22]
+
+
+
+
+
+
