@@ -2,8 +2,7 @@
 
 Wij hebben 2 april onze eerste sprint gehad. Na het bespreken van deze eerste sprint hebben wij een retrospective gedaan. Hieronder staat een foto van onze eerste retrospective.
 
-![Retrospective 1](https://cdn.discordapp.com/attachments/1086192790754562090/1224660817325068388/20240402_110408.jpg?ex=661e4d43&is=660bd843&hm=3f5f07df9e9ab70bc83853f037941a04a390748160e02e091d8696654970a161&)
-_(Retrospective 1)_
+![Retrospective 1](https://cdn.discordapp.com/attachments/1086192790754562090/1224660817325068388/20240402_110408.jpg?ex=6780f0c3&is=677f9f43&hm=79951466b9874be685fa61005adb4bcfa007c87a5cbb410f74b6fc25d46fb0b5&)
 
 Deze ster staat verdeeld over 5 delen. Deze zijn:
 
